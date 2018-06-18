@@ -4,7 +4,7 @@ Willkommen beim Wiki der Clubstation!
 [[images/titelbild.jpg|Die Geräte]]
 ***
 
-Projekte und Events von DL0DX:
+Geräte, Projekte und Events von DL0DX:
 * [Antennen und Ausrüstung](Antennen)
 * [Das LoRaWAN-Gateway](LoRaWAN)
 * [Reparatur der Endstufe durch DL6WA letztes Jahr](Endstufe)
@@ -16,7 +16,7 @@ Projekte und Events von DL0DX:
 * [Verbindung zum HamNet](HamNet)
 * [Configuration der PCs auf der Clubstation](PCs)
 * [Funkbetrieb](Funkbetrieb)
-* Events
+* [Events](Events)
 * [Bearbeiten des Wiki](Wiki)
 * [Testseite](Testseite)
 * [Impressum](Impressum)
