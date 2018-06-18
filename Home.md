@@ -1,7 +1,7 @@
 Willkommen beim Wiki der Clubstation!
 
 ***
-![Die Geräte](/images/titelbild.jpg)
+[[images/titelbild.jpg|Die Geräte]]
 ***
 
 Projekte und Events von DL0DX:
