@@ -1,7 +1,7 @@
 Willkommen beim Wiki der Clubstation!
 
 ***
-![Die Geräte](https://github.com/dl0dx/clubstation/blob/master/station.geraete_20160508.jpg)
+![Die Geräte](/images/titelbild.jpg)
 ***
 
 Projekte und Events von DL0DX:
