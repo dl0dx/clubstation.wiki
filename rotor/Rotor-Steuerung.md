@@ -12,7 +12,7 @@
 ### Rotor : 15m
 ### Rotor : 10m
 ### Rotor : 20m
-[[/rotor/bedienungsanleitung-RC-rotor.pdf | Bedienungsanleitung und Schaltplan RC5]]
+[bedienungsanleitung-RC-rotor.pdf](https://dl0dx.github.io/clubstation/wiki/rotor/bedienungsanleitung-RC-rotor.pdf)
 
 ## Plan:
 Prototypisch soll ein neues Steuergerät für einen der Rotoren ausprobiert werden (welche)
