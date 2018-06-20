@@ -9,7 +9,7 @@ Geräte, Projekte und Events von DL0DX:
 * [Das LoRaWAN-Gateway](LoRaWAN)
 * [Reparatur der Endstufe durch DL6WA letztes Jahr](Endstufe)
 * [Fieldday](Fieldday)
-* [Rotor-Steuerung](//rotor/Rotor-Steuerung.md)
+* [Rotor-Steuerung](Rotor-Steuerung.md)
 * [Anschaffung einer neuen Groundplane Antenne](Groundplane)
 * DMR-Gateway
 * [Verbindung zum Freifunk Netzwerk](Freifunk)
