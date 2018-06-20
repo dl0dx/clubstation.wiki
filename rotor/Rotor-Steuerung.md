@@ -12,7 +12,7 @@
 ### Rotor : 15m
 ### Rotor : 10m
 ### Rotor : 20m
-[bedienungsanleitung-RC-rotor.pdf](https://dl0dx.github.io/clubstation/wiki/rotor/bedienungsanleitung-RC-rotor.pdf)
+[bedienungsanleitung-RC-rotor.pdf](https://www.github.io/dl0dx/clubstation/wiki/rotor/bedienungsanleitung-RC-rotor.pdf)
 
 ## Plan:
 Prototypisch soll ein neues Steuergerät für einen der Rotoren ausprobiert werden (welche)
