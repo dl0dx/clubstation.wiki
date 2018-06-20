@@ -12,6 +12,7 @@
 ### Rotor : 15m
 ### Rotor : 10m
 ### Rotor : 20m
+[[bedienungsanleitung-RC-rotor.pdf | Bedienungsanleitung und Schaltplan RC5]]
 
 ## Plan:
 Prototypisch soll ein neues Steuergerät für einen der Rotoren ausprobiert werden (welche)
