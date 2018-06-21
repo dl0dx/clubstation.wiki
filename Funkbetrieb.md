@@ -16,7 +16,7 @@ Das 80m Amateurfunkband ist mit seiner Bandbreite im Verhältnis zur Frequenz se
 80m  3,5 -  3,800 MHz - 300 kHz Bandbreite <br/>
 
 im Vergleich:<br/>
-40m  7,0 -  7,200 MMz - 200 kHz Bandbreite<br/>
+40m   7,0 -  7,200 MMz - 200 kHz Bandbreite<br/>
 20m 14,0 - 14,350 MHz - 350 kHz Bandbreite<br/>
 15m 21,0 - 21,450 MHz - 450 kHz Bandbreite<br/>
 
