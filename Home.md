@@ -6,7 +6,6 @@ Willkommen beim Wiki der Clubstation!
 
 Geräte, Projekte und Events von DL0DX:
 * [Antennen und Ausrüstung](Antennen)
-* [Station A](TS 2000)
 * [Das LoRaWAN-Gateway](LoRaWAN)
 * [Reparatur der Endstufe durch DL6WA letztes Jahr](Endstufe)
 * [Fieldday](Fieldday)
