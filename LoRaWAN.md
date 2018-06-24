@@ -1,7 +1,7 @@
 An der Clubstation wird ein LoRaWAN Gateway betrieben.
 
-* Modell : 
-* Antenne : ca 17m (?) über Grund
-* Reichweite : im Umkreis von ca 15km(?) erreichbar
+* Modell : LorixONE
+* Antenne : ca. 30 m über Grund
+* Reichweite : im Umkreis von bis zu ca. 11 km (bei freier Sicht) erreichbar
 
-Das Gateway ist Teil des [TheThinksNetwork](https://www.thethingsnetwork.org/u/dl1kid).
+Das Gateway ist Teil des [TheThingsNetwork](https://www.thethingsnetwork.org/u/dl1kid).
