@@ -1,14 +1,12 @@
 * 6m  geht jetzt auch 
 
 == Funkbetrieb auf 80m ==
-Empfohlene Betriebsweise auf 80m
-* In der Nähe der Bandenden (3,50Mhz - 3,55 Mhz und 3,75Mhz - 3,80Mhz)
-  * PA mit reduzierter Leistung ansteuern ?
-  * Nur ohne PA funken ?
-  * PA einfach resetten?
-  * Sonst: rechte Station strahlt links ein und linker PC stürzt ab ?
-
-* In der Bandmitte 3,650Mhz keine Einschränkungen 
+Empfohlene Betriebsweise auf 80m:
+In der Nähe der Bandenden (3,50Mhz - 3,55 Mhz und 3,75Mhz - 3,80Mhz)
+sollte die PA mit reduzierter Leistung angesteuert werden.
+Durch das schlechtere SWR im Bereich der Bandenden kann es auch zu Einstreuungen
+in den PC kommen.
+In der Bandmitte (3,650Mhz) sind keine Einschränkungen zu beachten.
  
 === Hinweis zum 80m Dipol ===
 
