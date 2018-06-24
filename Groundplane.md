@@ -1,3 +1,3 @@
 # Groundplane
 
-* Model hy-gain AV-640
+* Model Hy-Gain AV-640
