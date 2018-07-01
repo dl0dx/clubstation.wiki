@@ -12,3 +12,4 @@ Zum Glück konnte DL6WA sie wieder zum laufen bekommen:
 * Was musste alles neu justiert werden ?
 * Fotos von der Reparatur ?
 * Schaltpläne ?
+2m Endstufe KA 650 B ES Elektronik
