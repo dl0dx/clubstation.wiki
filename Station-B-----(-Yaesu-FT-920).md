@@ -1,1 +1,1 @@
-## 
+##  Yaesu FT 920 mit DM2DA Endstufe für Konteste
