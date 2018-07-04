@@ -16,10 +16,31 @@ Wikis haben viele Vorteile:
 * Jede nützliche Info zur Clubstation kann dem Wiki hinzugefügt werden
 * Keine Angst vorm editieren man kann nichts "kaputt" machen
 * Stichworte oder ausführliche Beschreibungen je nach Geschmack
-* Zum bearbeiten benötigt man einen Github Account
-  * Kostenlos
-  * Anmelden auf Github mit Email-Adresse, Login (z.B. Rufzeichen) und Passwort
-  * Dannach bescheid sagen dann wird der Account hinzugefügt
 * Ein Wiki ist nie fertig, sondern wird immer weiter verbessert
 * Wikis haben keinen Eigentümer. Jeder kann jede Seite ändern
 * Wikis sind unstrukturiert und haben kein schönes Layout. Bei Wikis ist das Perfekte der Feind des Guten
+
+### Zugriff auf das Wiki
+Das Wiki läuft auf Github. Bei Github gibt es unterschiedliche abgestufte Nutzerrechte:
+
+* Jeder kann aus dem Internet Wikis und öffentliche Repositories lesen
+* Alle Githubuser können Issus (== Verbesserungsvorschläge ) anlegen
+* Githubuser die zusätzlich Mitglied der DL0DX-Github-Organisation sind können:
+  * Wikis und Repositories bearbeiten
+  * Private Repositories lesen
+  * andere Githubuser zur DL0DX-Github-Organisation einladen
+
+### Anmelden bei Github
+* Einfach und kostenlos
+  1. Login ausdenken (z.B. Rufzeichen)
+  2. Mailadresse eingeben
+  3. Passwort ausdenken und zweimal eingeben
+  4. OK Klicken
+  5. Auf Bestätigungsmail reagieren
+ 
+### Private Repositories
+Private Repositories können unmittelbar nur durch Mitglieder der DL0DX Organisation gelesen werden.
+***
+**Sensible Daten sollten aber trotzdem auf keinen Fall hochgeladen werden !**
+
+ 
