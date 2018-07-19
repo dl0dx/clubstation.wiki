@@ -1,7 +1,7 @@
 ## Sonderrufzeichen
 
 ### DL150HZ
-* 150 . Geburtstags von [Heinrich Hertz](https://de.wikisource.org/wiki/Heinrich_Hertz) (* 22. Februar 1857)
+* 150 . Geburtstags von [Heinrich Hertz (* 22. Februar 1857, † 1. Januar 1894)](https://de.wikisource.org/wiki/Heinrich_Hertz)
 * Aktiv: 01.07.2007 bis 30.06.2008
 
 ### DL2017TDF Tour-de-France
