@@ -16,7 +16,7 @@ Geräte, Projekte und Events von DL0DX:
 * [Verbindung zum HamNet](HamNet)
 * [Configuration der PCs auf der Clubstation](PCs)
 * [Funkbetrieb](Funkbetrieb)
-* [Events](Events)
+* [Events & Sonderrufzeichen](Events)
 * [Bearbeiten des Wiki](Wiki)
 * [Testseite](Testseite)
 * [Impressum](Impressum)
