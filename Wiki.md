@@ -27,8 +27,10 @@ Das Wiki läuft auf Github. Bei Github gibt es unterschiedliche abgestufte Nutze
 * Alle Githubuser können Issus (== Verbesserungsvorschläge ) anlegen
 * Githubuser die zusätzlich Mitglied der DL0DX-Github-Organisation sind können:
   * Wikis und Repositories bearbeiten
-  * Private Repositories lesen
+  * PRIVATE Repositories lesen und bearbeiten.
   * andere Githubuser zur DL0DX-Github-Organisation einladen
+  * Neue Repositories anlegen.
+  * Repositories auf PRIVATE oder PUBLIC stellen.
 
 ### Anmelden bei Github
 * Einfach und kostenlos
@@ -38,9 +40,10 @@ Das Wiki läuft auf Github. Bei Github gibt es unterschiedliche abgestufte Nutze
   4. OK Klicken
   5. Auf Bestätigungsmail reagieren
  
-### Private Repositories
-Private Repositories können unmittelbar nur durch Mitglieder der DL0DX Organisation gelesen werden.
+### PRIVATE Repositories
+PRIVATE Repositories können unmittelbar nur durch Mitglieder der DL0DX Organisation gelesen werden.
 ***
-**Sensible Daten sollten aber trotzdem auf keinen Fall hochgeladen werden !**
-
+**Sensible Daten sollten aber trotzdem auf keinen Fall hochgeladen werden !
+***
+[Interner Bereich: https://github.com/dl0dx/intern](https://github.com/dl0dx/intern)
  
