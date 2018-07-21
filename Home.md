@@ -21,3 +21,4 @@ Geräte, Projekte und Events von DL0DX:
 * [Testseite](Testseite)
 * [Impressum](Impressum)
 * [Notfunk](Notfunk)
+* [Interner Bereich](https://github.com/dl0dx/intern)
