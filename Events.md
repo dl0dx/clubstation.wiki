@@ -1,5 +1,11 @@
 ## Sonderrufzeichen
 
+### DL19JDAY (Japantag in Düsseldorf)
+* ACTIVE 04/15/2019 to 05/26/2019
+* Operators : DK7TX, DO6PA, DO4TP, DL0DX
+<img src="https://github.com/dl0dx/clubstation/blob/master/dl19JDAY" alt="DK18FWC" width="50%">
+
+
 ### DK18FWC (Fußball-WM)
 * Aktiv: 01.06.2018 bis 15.07.2018
 * Kontakte 11158, Unique: 6127, DXCC countries: 100
