@@ -3,7 +3,7 @@
 ### DL19JDAY (Japantag in Düsseldorf)
 * ACTIVE 04/15/2019 to 05/26/2019
 * Operators : DK7TX, DO6PA, DO4TP, DL0DX
-<img src="https://github.com/dl0dx/clubstation/blob/master/dl19JDAY" alt="DK18FWC" width="50%">
+<img src="https://github.com/dl0dx/clubstation/blob/master/dl19jday.jpg" alt="DK18FWC" width="50%">
 
 
 ### DK18FWC (Fußball-WM)
