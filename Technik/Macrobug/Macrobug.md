@@ -12,3 +12,4 @@ Unterlagen dazu ins Wiki gestellt.
 [](Technik/Macrobug/macrobug_placement.jpg)
 [](Technik/Macrobug/macrobug_top.jpg)
 [](Technik/Macrobug/macrobug_bottom.jpg)
+
