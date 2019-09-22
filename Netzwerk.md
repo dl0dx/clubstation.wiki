@@ -24,8 +24,8 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 * Adressbereich: 44.224.24.139/29
 * Knoten:
   * 44.224.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200
-  * 44.224.24.138 - Nanostation bei DB0DSP (Funkbrücke zu DB0DUX), Ubiquiti NanoStation M5
-  * 44.224.24.139 - Nanostation bei DB0DUX (Funkbrücke zu DB0DSP), Ubiquiti NanoStation M5
+  * 44.224.24.138 - Nanostation bei DB0DSP (zu DB0DUX), Ubiquiti NanoStation M5
+  * 44.224.24.139 - Nanostation bei DB0DUX (zu DB0DSP), Ubiquiti NanoStation M5
   * 44.224.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
 
 ### Hamnet-User-Netz
