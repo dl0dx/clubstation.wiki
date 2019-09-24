@@ -30,10 +30,15 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 
 ### Hamnet-User-Netz
 * Adressbereich: 44.225.49.64/28
-* DHCP-Bereich: 44.225.49.68 - 44.225.49.78
+* DHCP-Bereich: 44.225.49.71 - 44.225.49.78
 * Knoten:
   * 44.225.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
   * 44.225.49.66 - Internet-Router bei DL0DX, bintec R232bw
+  * 44.225.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.225.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.225.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.225.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
+  * DHCP - diverse Benutzer über den User-Einstieg
 
 ## Netzwerk-Topologie
 Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt (siehe Beschriftung an den Switchen).
@@ -52,7 +57,7 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * eth1 - 44.224.24.136 (hamnet backbone)
 * eth2 - 192.168.22.0 (dl0dx)
 * eth3 -
-* eth4 - 44.225.49.64 (hamnet user)
+* eth4 - 44.225.49.65 (hamnet user)
 * eth5 -
 
 Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Internet-Router bei DL0DX auf. Dieser Internet-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
