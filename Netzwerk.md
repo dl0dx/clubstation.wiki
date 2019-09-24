@@ -39,3 +39,20 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt (siehe Beschriftung an den Switchen).
 * VLAN 1: Clubstaions-Netzwerk
 * VLAN 44: Hamnet-User-Netzwerk
+
+## Router
+### Internet-Router, bintec R232bw
+* en1-0	- 44.225.49.66 (hamnet user)
+* en1-1 -
+* en1-2 -
+* en1-3	- 192.168.22.1 (dl0dx)
+* en5-0 - DHCP (schule)
+
+### Hamnet-Router, Mikrotik RB450
+* eth1 - 44.224.24.136 (hamnet backbone)
+* eth2 - 192.168.22.0 (dl0dx)
+* eth3 -
+* eth4 - 44.225.49.64 (hamnet user)
+* eth5 -
+
+Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Internet-Router bei DL0DX auf. Dieser Internet-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
