@@ -60,4 +60,39 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * eth4 - 44.225.49.65 (hamnet user)
 * eth5 -
 
+## Internet
 Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Internet-Router bei DL0DX auf. Dieser Internet-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
+
+<pre>
+ ─┬── Internet-Traffic
+  │
+ ┏│━┓
+ ┃└╖┃  VPN-Router im Internet (verpackt Internet in IPSec-Tunnel)
+ ┗━║┛
+   ║
+   ║ Internet (PPTP-VPN) [31 ms]
+   ║
+  ┏║━┓
+  ┃╙┐┃ DB0GW Duisburg
+  ┗━╎┛
+    ╎
+    ╎ Funkstrecke (Hamnet) [5,6 GHz / 10 MHz / 19,4 km / 2 ms]
+    ╎
+   ┏╎━┓
+   ┃└┐┃ DB0HSN Krefeld
+   ┗━╎┛
+     ╎
+     ╎ Funkstrecke (Hamnet) [5,8 GHz / 10 MHz / 17,7 km / 6 ms]
+     ╎
+    ┏╎━┓
+    ┃└┐┃ DB0DSP Düsseldorf
+    ┗━╎┛
+      ╎
+      ╎ Funkstrecke (Hamnet) [ISM 5,5 GHz / 40 MHz / 2,1 km / 3 ms]
+      ╎
+     ┏╎━┓
+     ┃└┐┃ DB0DUX Düsseldorf (holt Internet aus IPSec-Tunnel)
+     ┗━│┛
+       │
+       └── Internet-Traffic für DL0DX
+</pre>
