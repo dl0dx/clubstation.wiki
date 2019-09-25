@@ -50,12 +50,12 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * en1-0	- 44.225.49.66 (hamnet user)
 * en1-1 -
 * en1-2 -
-* en1-3	- 192.168.22.1 (dl0dx)
+* en1-3	- 192.168.22.1 (clubstation)
 * en5-0 - DHCP (schule)
 
 ### Hamnet-Router, Mikrotik RB450
 * eth1 - 44.224.24.136 (hamnet backbone)
-* eth2 - 192.168.22.0 (dl0dx)
+* eth2 - 192.168.22.254 (clubstation)
 * eth3 -
 * eth4 - 44.225.49.65 (hamnet user)
 * eth5 -
