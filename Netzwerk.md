@@ -70,7 +70,7 @@ Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunne
  ┃└╖┃  VPN-Router im Internet (verpackt Internet in IPSec-Tunnel)
  ┗━║┛
    ║
-   ║ Internet (PPTP-VPN) [31 ms]
+   ║ Internet (PPTP-VPN) [~14 Hops / 31 ms]
    ║
   ┏║━┓
   ┃╙┐┃ DB0GW Duisburg
