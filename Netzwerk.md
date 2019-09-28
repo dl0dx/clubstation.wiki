@@ -54,7 +54,7 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 
 ### Hamnet-Router, Mikrotik RB450
 * eth1 - 44.224.24.136 (hamnet backbone)
-* eth2 - 192.168.22.254 (clubstation)
+* eth2 -
 * eth3 -
 * eth4 - 44.225.49.65 (hamnet user)
 * eth5 -
