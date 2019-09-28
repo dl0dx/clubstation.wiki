@@ -6,14 +6,13 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 * Adressbereich: 192.168.22.0/24
 * DHCP-Bereich: 192.168.22.101 - 192.168.22.149
 * Knoten:
-  * 192.168.22.1 - Internet-Router bei DL0DX, bintec R232bw
+  * 192.168.22.1 - Clubstations-Router bei DL0DX, bintec R232bw, __DHCP-Server__
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
   * 192.168.22.110 - WebRX, Raspberry Pi
   * 192.168.22.250 - Anwesenheits-Sensor, Raspberry Pi
-  * 192.168.22.254 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, __DHCP-Server__
   * 192.168.22.??? - AccessPoint für WLAN "DL0DX"
   * 192.168.22.??? - Hamnet-Telefon, Linksys SPA941
   * DHCP - LoraWAN-Empfänger (außen), Lorix One
@@ -33,7 +32,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 * DHCP-Bereich: 44.225.49.71 - 44.225.49.78
 * Knoten:
   * 44.225.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
-  * 44.225.49.66 - Internet-Router bei DL0DX, bintec R232bw
+  * 44.225.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
   * 44.225.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
   * 44.225.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
   * 44.225.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
@@ -46,7 +45,7 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * VLAN 44: Hamnet-User-Netzwerk
 
 ## Router
-### Internet-Router, bintec R232bw
+### Clubstations-Router, bintec R232bw
 * en1-0	- 44.225.49.66 (hamnet user)
 * en1-1 -
 * en1-2 -
@@ -74,7 +73,7 @@ Bei DL0DX gibt es die automatisch arbeitende Station DB0DUX. DB0DUX ist über Fu
 </pre>
 
 ## Internet
-Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Internet-Router bei DL0DX auf. Dieser Internet-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
+Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Clubstations-Router bei DL0DX auf. Dieser Clubstations-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
 
 <pre>
  ─┬── Internet-Traffic
