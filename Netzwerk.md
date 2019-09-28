@@ -39,6 +39,10 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.225.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
   * DHCP - diverse Benutzer über den User-Einstieg
 
+### Schul-Netz
+* Adressbereich: ___unbekannt___
+Bis vor vielen Jahren konnte die Clubstation über das Schulnetz ins Internet gelangen. Seit einer Umstellung des Schulnetzes ist dies aber nicht mehr möglich. Das Netzwerkkabel, welches die Clubstation mit dem Schulnetz verbindet, ist in einem Switch der Schule in einem Raum unterhalb der Clubstation eingesteckt. Auch, wenn das Schulnetz derzeit für die Clubstation nutzlos ist, bleibt das Kabel in der Clubstation eingesteckt, damit das Kabel nicht von der Schule entfernt wird, weil es inaktiv scheint. Eventuell gibt es irgendwann einmal wieder einen nützlichen Sinn.
+
 ## Netzwerk-Topologie
 Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt (siehe Beschriftung an den Switchen).
 * VLAN 1: Clubstaions-Netzwerk
