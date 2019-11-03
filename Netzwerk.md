@@ -20,7 +20,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * DHCP - diverse PCs und WLAN-Geräte
 
 ### Hamnet-Backbone-Netz
-* Adressbereich: 44.224.24.139/29
+* Adressbereich: 44.224.24.136/29
 * Knoten:
   * 44.224.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200
   * 44.224.24.138 - Nanostation bei DB0DSP (zu DB0DUX), Ubiquiti NanoStation M5
@@ -58,7 +58,7 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * en5-0 - DHCP (schule)
 
 ### Hamnet-Router, Mikrotik RB450
-* eth1 - 44.224.24.136 (hamnet backbone)
+* eth1 - 44.224.24.140 (hamnet backbone)
 * eth2 -
 * eth3 -
 * eth4 - 44.225.49.65 (hamnet user)
