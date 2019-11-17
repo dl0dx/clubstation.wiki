@@ -13,8 +13,8 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
   * 192.168.22.110 - WebRX, Raspberry Pi
   * 192.168.22.250 - Anwesenheits-Sensor, Raspberry Pi
-  * 192.168.22.??? - AccessPoint für WLAN "DL0DX"
-  * 192.168.22.??? - Hamnet-Telefon, Linksys SPA941
+  * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
+  * DHCP - Hamnet-Telefon, Linksys SPA941
   * DHCP - LoraWAN-Empfänger (außen), Lorix One
   * DHCP - Freifunk-Router (außen), TP-Link TL-WA801ND
   * DHCP - diverse PCs und WLAN-Geräte
@@ -22,21 +22,21 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 ### Hamnet-Backbone-Netz
 * Adressbereich: 44.224.24.136/29
 * Knoten:
-  * 44.224.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200
-  * 44.224.24.138 - Nanostation bei DB0DSP (zu DB0DUX), Ubiquiti NanoStation M5
-  * 44.224.24.139 - Nanostation bei DB0DUX (zu DB0DSP), Ubiquiti NanoStation M5
-  * 44.224.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
+  * 44.148.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200
+  * 44.148.24.138 - Nanostation bei DB0DSP (zu DB0DUX), Ubiquiti PowerBeam M5 400-ISO (Station)
+  * 44.148.24.139 - Nanostation bei DB0DUX (zu DB0DSP), Ubiquiti PowerBeam M5 400-ISO (AccessPoint)
+  * 44.148.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
 
 ### Hamnet-User-Netz
-* Adressbereich: 44.225.49.64/28
-* DHCP-Bereich: 44.225.49.71 - 44.225.49.78
+* Adressbereich: 44.149.49.64/28
+* DHCP-Bereich: 44.149.49.71 - 44.149.49.78
 * Knoten:
-  * 44.225.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
-  * 44.225.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
-  * 44.225.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.225.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.225.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.225.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
+  * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
+  * 44.149.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.149.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.149.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.149.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
   * DHCP - diverse Benutzer über den User-Einstieg
 
 ### Schul-Netz
@@ -51,30 +51,30 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 
 ## Router
 ### Clubstations-Router, bintec R232bw
-* en1-0	- 44.225.49.66 (hamnet user)
+* en1-0	- 44.149.49.66 (hamnet user)
 * en1-1 -
 * en1-2 -
 * en1-3	- 192.168.22.1 (clubstation)
 * en5-0 - DHCP (schule)
 
 ### Hamnet-Router, Mikrotik RB450
-* eth1 - 44.224.24.140 (hamnet backbone)
+* eth1 - 44.148.24.140 (hamnet backbone)
 * eth2 -
 * eth3 -
-* eth4 - 44.225.49.65 (hamnet user)
+* eth4 - 44.149.49.65 (hamnet user)
 * eth5 -
 
 ## Hamnet
 Bei DL0DX gibt es die automatisch arbeitende Station DB0DUX. DB0DUX ist über Funk (jeweils ein Ubiquiti PowerBeam M5 400 ISO) an DB0DSP und damit ans Hamnet angebunden. DB0DUX stellt über vier Sektor-Antennen (jeweils Ubiquiti NanoStation M5) einen Benutzer-Einstieg auf 5 GHz bereit (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux)). Ebenfalls als Benutzer ist DL0DX über den Clubstations-Router per Ethernet-Kabel an DB0DUX und damit ans Hamnet angebunden.
 
 <pre>
- ┏━━━━━━━━┓ ╭┐    ┌╮ ┏━━━━━━━━┓ ┏━━━━━━━┓
- ┃ DB0DSP ┠─┤│┄┄┄┄│├─┨ DB0DUX ┠─┨ DL0DX ┃
- ┗━━━━━━━━┛ ╰┘    └╯ ┗┯━━━━━━┯┛ ┗━━━━━━━┛
-                    ┌┐│┌┐  ┌┐│┌┐
-                    │├┴┤│  │├┴┤│
-                    └┘ └┘  └┘ └┘
-                   User-Einstiege
+ ┏━━━━━━━━┓ ╭┐   HF   ┌╮ ┏━━━━━━━━┓     LAN      ┏━━━━━━━┓
+ ┃ DB0DSP ┠─┤│┄┄┄┄┄┄┄┄│├─┨ DB0DUX ┠──┬────────┬──┨ DL0DX ┃
+ ┗━━━━━━━━┛ ╰┘        └╯ ┗━━━━━━━━┛  │        │  ┗━━━━━━━┛
+                                  ╭╮ │ ╭╮  ╭╮ │ ╭╮
+                                  │├─┴─┤│  │├─┴─┤│
+                                  ╰╯   ╰╯  ╰╯   ╰╯
+                                  HF-User-Einstiege
 </pre>
 
 ## Internet
