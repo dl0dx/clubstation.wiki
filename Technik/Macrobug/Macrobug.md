@@ -15,3 +15,13 @@ Unterlagen dazu ins Wiki gestellt.
 <img src="Technik/Macrobug/macrobug_top.jpg"         alt="Layout oben"     >
 <img src="Technik/Macrobug/macrobug_bottom.jpg"      alt="Layout unten"    >
 
+## Macrobug Firmware Flashen
+Die Firmware besteht aus den beiden Dateien
+[macrobug_trainer.hex](Technik/Macrobug/macrobug_trainer.hex) und
+[macrobug_trainer.eep](Technik/Macrobug/macrobug_trainer.eep).
+Man kann die Firmeware z.B. mit dem programm `avrdude` und einem `USBasp`
+Programmer installieren indem man folgende drei Schritte der Reihe nach durchführt:
+
+1. `avrdude -p 8515 -c usbasp -e -U flash:w:macrobug_trainer.hex` (Chip löschen und Flash programmieren)
+2. `avrdude -p 8515 -c usbasp -U eeprom:w:macrobug_trainer.eep` (EEPROM  beschreiben)
+3. `avrdude -p 8515 -c usbasp -U lock:w:0xFD:m` (Lock-Bits setzen)
