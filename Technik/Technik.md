@@ -8,6 +8,7 @@ Manunal und Betriebsanleitungen
 * [Die AV-640 Groundplane](Groundplane)
 * [Configuration der PCs auf der Clubstation](PCs)
 * [Funkbetrieb](Funkbetrieb)
-* [Macrobug automatische Morsetaste](Macrobug)
+* [Macrobug (automatische Morsetaste)](Macrobug)
+* [SEQ-Keyer (umfassend konfigurierbarer PTT-Sequenzer)](SEQ-Keyer)
 * [Testseite zum ausprobieren des Wiki](Testseite)
 
