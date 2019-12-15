@@ -1,7 +1,7 @@
 # Macrobug
 
 ## Automatische Morsetaste
-### Design von Burkhard John (†2010) DK5JG SK.
+### Design von Burkhard John DK5JG SK (†2010) .
 
 Der Macrobug ist seit Jahren bei Mitgliedern von R-01 täglich im Einsatz.
 Desshalb wurden nochmal die Betriebsanleitung und einige technische
