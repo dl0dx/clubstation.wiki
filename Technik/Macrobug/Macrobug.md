@@ -19,8 +19,9 @@ Unterlagen dazu ins Wiki gestellt.
 Die Firmware besteht aus den beiden Dateien
 [macrobug_trainer.hex](Technik/Macrobug/macrobug_trainer.hex) und
 [macrobug_trainer.eep](Technik/Macrobug/macrobug_trainer.eep).
-Man kann die Firmeware z.B. mit dem programm `avrdude` und einem `USBasp`
-Programmer installieren indem man folgende drei Schritte der Reihe nach durchführt:
+Man kann die Firmeware z.B. mit dem Programm `avrdude` und einem `USBasp`-Programmer
+installieren.
+Dazu führt man folgende drei Schritte der Reihe nach durch:
 
 1. `avrdude -p 8515 -c usbasp -e -U flash:w:macrobug_trainer.hex` (Chip löschen und Flash programmieren)
 2. `avrdude -p 8515 -c usbasp -U eeprom:w:macrobug_trainer.eep` (EEPROM  beschreiben)
