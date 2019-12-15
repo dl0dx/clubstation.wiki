@@ -17,8 +17,8 @@ Unterlagen dazu ins Wiki gestellt.
 
 ## Macrobug Firmware Flashen
 Die Firmware besteht aus den beiden Dateien
-[macrobug_trainer.hex](Technik/Macrobug/macrobug_trainer.hex) und
-[macrobug_trainer.eep](Technik/Macrobug/macrobug_trainer.eep).
+[macrobug.hex](Technik/Macrobug/macrobug.hex) und
+[macrobug.eep](Technik/Macrobug/macrobug.eep).
 Man kann die Firmeware z.B. mit dem Programm `avrdude` und einem `USBasp`-Programmer
 installieren.
 Dazu führt man folgende drei Schritte der Reihe nach durch:
