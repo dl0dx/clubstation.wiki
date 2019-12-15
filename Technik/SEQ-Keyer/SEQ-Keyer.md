@@ -36,5 +36,10 @@ von Empfangs- auf Sendebetrieb umgeschaltet werden und umgekehrt.
 Die komplette Beschreibung der Keyers, inclusive Schaltplänen:
 [Manual](Technik/SEQ-Keyer/seq_keyer.pdf "Download SEQ-Keyer Manual").
 
+![](Technik/SEQ-Keyer/seq_keyer_front_1.JPG)
+![](Technik/SEQ-Keyer/seq_keyer_heck_1.JPG)
+![](Technik/SEQ-Keyer/seq_keyer_innen_1.JPG)
+
+
 
 
