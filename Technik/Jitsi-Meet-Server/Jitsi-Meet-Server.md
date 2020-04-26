@@ -228,12 +228,13 @@ kann es durchaus sein, dass Pakete erst compiliert werden müssen.
 (Wenn man selbst Pakete entwickelt - natürlich auch).
 
 ## TL;DR
+Vom ersten Login bis zur fertigen Installation sind nur 5 Schritte nötig.  
 ```
 nix-channel --add https://github.com/dm1mf/nixpkgs/archive/69c26e9dc0bf68f9858302787b66c2a88402af33.tar.gz nixos
-
 nix-channel --update
 ```
-
+Die Konfigurationsdatei von oben runterladen.
+Hostname und EMail-Adresse anpassen.
 Dann Konfiguration nach `/etc/nixos/configuration.nix` kopieren.
 Danach:
 ```
