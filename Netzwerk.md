@@ -8,6 +8,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 * Knoten:
   * 192.168.22.1 - Clubstations-Router bei DL0DX, bintec R232bw, __DHCP-Server__
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
+  * 192.168.22.11 - Proxmox (Virtualisierungsserver)
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
