@@ -12,7 +12,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
-  * 192.168.22.110 - WebRX, Raspberry Pi
+  * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04
   * 192.168.22.250 - Anwesenheits-Sensor, Raspberry Pi
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
@@ -48,7 +48,7 @@ Bis vor vielen Jahren konnte die Clubstation über das Schulnetz ins Internet ge
 
 ## Netzwerk-Topologie
 Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt (siehe Beschriftung an den Switchen).
-* VLAN 1: Clubstaions-Netzwerk
+* VLAN 1: Clubstations-Netzwerk
 * VLAN 44: Hamnet-User-Netzwerk
 
 ## Router
