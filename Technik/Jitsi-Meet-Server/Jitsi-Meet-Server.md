@@ -1,4 +1,4 @@
-# Jitsi-Meet Server mit NIXOS
+# Jitsi-Meet Server mit NixOS
 
 ## Clubtreffen als Videokonferenz
 Wegen der Corona-Pandemie können zur Zeit (d.h. seit 2020-03-22)
@@ -21,14 +21,14 @@ Vorteile eines eigenen Servers:
 
 * Zugriff auf die Technik.
 
-## NIXOS
-NIXOS ist ein Betriebssystem auf Linux-Basis mit vielen interessanten Features.
-NIXOS hiflt dabei, ein Linux-System reproduzierbar zu konfigurieren und zu installieren.
+## NixOS
+NixOS ist ein Betriebssystem auf Linux-Basis mit vielen interessanten Features.
+NixOS hiflt dabei, ein Linux-System reproduzierbar zu konfigurieren und zu installieren.
 
 ## Infrastruktur
 Der Jitsi-Server wurde mit AWS aufgesetzt.
 Die folgende Beschreibung konzentriert sich auf die Konfiguration des eigentlichen
-Servers mit NIXOS und ist nicht AWS spezifisch.
+Servers mit NixOS und ist nicht AWS spezifisch.
 
 Folgendes wird vorausgesetzt:
 
@@ -37,9 +37,8 @@ Folgendes wird vorausgesetzt:
 
 * Der Server hat einen DNS-Eintrag.
 
-* Auf dem Server ist NIXOS vorinstalliert.
-  Bei AWS kann man z.B. `ami-00a7fafd7e237a330` (NIXOS-19.09) verwenden.
-  Jedes (nicht zu alte) NIXOS sollte funktionieren.
+* Auf dem Server ist NixOS-20.09 vorinstalliert.
+  Bei AWS kann man z.B. `ami-01d4a0c2248cbfe38` verwenden.
 
 * Ein Server mit 4GB RAM und ca. 10GB Festplatte und schneller Internetanbindung sollte genügen. 
 
@@ -53,70 +52,41 @@ Es können erhebliche Kosten entstehen.
 ## Installation des Jitsi-Meet Servers
 
 Nachdem man einen entsprechenden Server (z.B. bei AWS) provisioniert hat,
-sind nur drei Schritte erforderlich um Jitsi-Meet zu installieren:
+sind nur zwei Schritte erforderlich um Jitsi-Meet zu installieren:
 
-1) Den NIX-Channel auswählen und updaten.
+1) Die Konfigurationsdatei anpassen.
 
-2) Die Konfigurationsdatei anpassen.
+2) Die Konfiguration bauen, starten und installieren.
 
-3) Die Konfiguration bauen, starten und installieren.
-
-### 1) NIX-Channel auswählen und updaten
-Dieser Schritt bestimmt die Version von NIXOS, die genutzt wird.
-Der `nix-channel --update` dauert einige Sekunden.
-In diesem Schritt wird ca. 1GB an Daten übertragen.
-
-```
-[root@ip-172-31-63-288:~]# nix-channel --list
-nixos https://nixos.org/channels/nixos-19.09
-
-[root@ip-172-31-63-288:~]# nix-channel --add https://github.com/dm1mf/nixpkgs/archive/69c26e9dc0bf68f9858302787b66c2a88402af33.tar.gz nixos
-
-[root@ip-172-31-63-288:~]# nix-channel --list
-nixos https://github.com/dm1mf/nixpkgs/archive/69c26e9dc0bf68f9858302787b66c2a88402af33.tar.gz
-
-[root@ip-172-31-63-288:~]# nix-channel --update
-these derivations will be built:
-  /nix/store/i14sbjjrs06w9fpz9q3bcp73szxb9q94-nixos.drv
-building '/nix/store/i14sbjjrs06w9fpz9q3bcp73szxb9q94-nixos.drv'...
-unpacking channels...
-created 1 symlinks in user environment
-```
-
-### 2) Konfigurationsdatei anpassen
+### 1) Konfigurationsdatei anpassen
 In `/etc/nixos/configuration.nix` wird der komplette Server mit allen
 Diensten und der gesamten installierten Software konfiguriert.
 Für AWS kann `/etc/nixos/configuration.nix` z.B. so aussehen:
 
 ```
 [root@ip-172-31-63-288:~]# cat /etc/nixos/configuration.nix
-{ config, pkgs, lib , ... }:
-{
+{ modulesPath, ... }: {
   # AWS spezifischer Teil
-  imports = [
-      <nixpkgs/nixos/modules/virtualisation/amazon-image.nix>
-  ];
+  imports = [ "${modulesPath}/virtualisation/amazon-image.nix" ];
   ec2.hvm = true;
 
-  # Grub Bootsektor NICHT neu installieren.
-  # Workaround für https://github.com/NixOS/nixpkgs/issues/62824
-  boot.loader.grub.device = lib.mkForce "nodev";
-
   # Allgemeiner Teil (nicht AWS spezifisch)
-  
-  # Jitsi-meet server.
+
   services.jitsi-meet = {
     enable = true;
-    hostName = "host-name.meine-domain.de";
-    nginx.enable = true;
-    prosody.enable = true;
-    videobridge.openFirewall = true;    
-    config.enableWelcomePage = true;
+    config = {
+        enableWelcomePage = true;
+        defaultLang = "de";
+        noticeMessage = "Mein online meeting";
+        gatherStats = false;
+        disableThirdPartyRequests = true;
+        localRecording.enabled = false;
+    };
+    hostName = "meinhostname.meinedomain.de";
   };
-
-  services.nginx.virtualHosts.${config.services.jitsi-meet.hostName} = {
-    enableACME = true;
-    forceSSL = true;
+  services.jitsi-videobridge = {
+    enable = true;
+    openFirewall = true;
   };
 
   networking = {
@@ -125,7 +95,7 @@ Für AWS kann `/etc/nixos/configuration.nix` z.B. so aussehen:
     firewall.allowedTCPPorts = [ 80 443];
   };
 
-  security.acme.email = "balblub@vgmx.de";
+  security.acme.email = "blablub@vgmx.de";
   security.acme.acceptTerms = true;
 }
 ```
@@ -144,12 +114,7 @@ und die anderen Teile der Konfigurationsdatei erhalten.
 
 TODO: Konkrete Hetzner-Config hinzufügen
 
-Die Konfiguration in `/etc/nixos/configuration.nix` muss zu der NIXOS-Version,
-die in 1) ausgewählt wurde, passen.
-D.h. die Konfiguration darf keine Optionen enthalten,
-die in der NIXOS-Version nicht unterstützt werden.
-
-### 3) Konfiguration installieren
+### 2) Konfiguration installieren
 Man installiert die Konfiguration mit:
 ```
 [root@ip-172-31-63-288:~]# nixos-rebuild test
@@ -166,29 +131,13 @@ Weitere Optionen sind:
 * `nixos-rebuild switch` : Baue die Konfiguration, starte Services
   und trage die Konfiguration als default im Bootloader ein.
 
-## Achtung
-Oben wird gezeigt, wie man einen Server mit einer bestimmten
-NIOS-Version reproduzierbar aufsetzen kann.
-(z.B die NIXOS-Version
-`https://github.com/dm1mf/nixpkgs/archive/69c26e9dc0bf68f9858302787b66c2a88402af33.tar.gz`.
-Dies ist die NIXOS-Version,
-welche beim Club-Meeting im März ausprobiert wurde.
-(Dies ist aber nicht unbedingt die beste Version.)
+## NixOS Spezialitäten
 
-An der Jitsi Integration für NIXOS wird zur Zeit gearbeitet (Stand April 2020 [Pull Request](https://github.com/NixOS/nixpkgs/pull/82920)).
-Im [Pull Request](https://github.com/NixOS/nixpkgs/pull/82920) ist auch erklärt,
-wie man die aktuellste Version mit den letzten Änderungen der Entwickler ausprobieren kann.
-
-Sobald Jitis in den offiziellen Releases von NIXOS unterstützt wird,
-macht es Sinn ein offizielles Release zu benutzten.
-
-## NIXOS Spezialitäten
-
-* NIXOS speichert alle Pakete und Konfiguration unter `/nix/store`.
+* NixOS speichert alle Pakete und Konfiguration unter `/nix/store`.
 In einem Dateisystem können gleichzeitig beliebig viele verschieden Version von
-NIXOS installiert sein.
+NixOS installiert sein.
 
-* Verschiedene Versionen von NIXOS,
+* Verschiedene Versionen von NixOS,
 die in `/nix/store` installiert sind, sind (fast) komplett unabhängig voneinander.
 Identische Pakete belegen nur einmal Speicherplatz.
 
@@ -197,7 +146,7 @@ Die alte Version bleibt erhalten und kann jederzeit wieder aktiviert werden.
 
 * Garbage-Collection: Nachdem man den Jitsi-Meet-Server installiert hat,
 kann man eine Garbage-Collection durchführen und hat (fast) keine
-Spuren mehr vom der NIXOS Version, die auf dem Festplattenimage vorinstalliert war.
+Spuren mehr vom der NixOS Version, die auf dem Festplattenimage vorinstalliert war.
 
 ## Garbage-Collection
 
@@ -211,12 +160,12 @@ Spuren mehr vom der NIXOS Version, die auf dem Festplattenimage vorinstalliert w
 
 ## Installations-Zeit: 10 Minuten
 Vom ersten Login bis zur fertigen Installation dauert die ganze Prozedur ca. 10 Minuten.
-In der Zeit werden die NIXOS Pakete aus dem Netz geladen.
+In der Zeit werden die NixOS Pakete aus dem Netz geladen.
 Es gibt aber einen Haken an der Sache:
 
 ### Compilieren vs Binary Cache
 
-NIXOS beruht darauf sämtliche Pakete reproduzierbar aus den Quellcodes zu compilieren.
+NixOS beruht darauf sämtliche Pakete reproduzierbar aus den Quellcodes zu compilieren.
 Da compilieren aber in der Praxis sehr zeitaufwendig ist,
 wird normalerweise ein Binary Cache benutzt (oder mehrere).
 Wenn ein Paket mit einer bestimmten Konfiguration und mit bestimmten
@@ -228,19 +177,12 @@ kann es durchaus sein, dass Pakete erst compiliert werden müssen.
 (Wenn man selbst Pakete entwickelt - natürlich auch).
 
 ## TL;DR
-Vom ersten Login bis zur fertigen Installation sind nur 5 Schritte nötig.  
-```
-nix-channel --add https://github.com/dm1mf/nixpkgs/archive/69c26e9dc0bf68f9858302787b66c2a88402af33.tar.gz nixos
-nix-channel --update
-```
-Die Konfigurationsdatei von oben runterladen.
-Hostname und EMail-Adresse anpassen.
-Dann Konfiguration nach `/etc/nixos/configuration.nix` kopieren.
-Danach:
-```
-nixos-rebuild test
-nixos-rebuild switch
-```
+Vom ersten Login bis zur fertigen Installation sind nur 4 Schritte nötig.
 
-[Hier](https://github.com/NixOS/nixpkgs/pull/82920) wird am Jitsi-Meet Server gearbeitet
-und es gibt neue Versionen zum ausprobieren.
+* Die Konfigurationsdatei von oben runterladen.
+
+* Hostname und EMail-Adresse anpassen.
+
+* Dann Konfiguration nach `/etc/nixos/configuration.nix` kopieren.
+
+* Danach: `nixos-rebuild switch`
