@@ -4,7 +4,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 
 ### Clubstations-Netz
 * Adressbereich: 192.168.22.0/24
-* DHCP-Bereich: 192.168.22.101 - 192.168.22.149
+* DHCP-Bereich: 192.168.22.201 - 192.168.22.249
 * Knoten:
   * 192.168.22.1 - Clubstations-Router bei DL0DX, bintec R232bw, __DHCP-Server__
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
@@ -13,6 +13,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.82 - Switch 2 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
   * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04
+  * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
@@ -21,13 +22,21 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * DHCP - Freifunk-Router (außen), TP-Link TL-WA801ND
   * DHCP - diverse PCs und WLAN-Geräte
 
-### Hamnet-Backbone-Netz
-* Adressbereich: 44.224.24.136/29
+### Hamnet-Backbone-Netz DB0DUX <-> DB0DSP
+* Adressbereich: 44.148.24.136/29
 * Knoten:
-  * 44.148.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200
+  * 44.148.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dsp))
   * 44.148.24.138 - Antenne bei DB0DSP zu DB0DUX, Ubiquiti PowerBeam M5 400-ISO (Station)
   * 44.148.24.139 - Antenne bei DB0DUX zu DB0DSP, Ubiquiti PowerBeam M5 400-ISO (AccessPoint)
   * 44.148.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
+
+### Hamnet-Backbone-Netz DB0DUX <-> DB0UKD
+* Adressbereich: 44.148.24.208/29
+* Knoten:
+  * 44.148.24.209 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
+  * 44.148.24.210 - Antenne bei DB0DUX zu DB0UKD, Ubiquiti airFiber 60 LR (Station)
+  * 44.148.24.213 - Antenne bei DB0UKD zu DB0DUX, Ubiquiti airFiber 60 LR (AccessPoint)
+  * 44.148.24.214 - Hamnet-Router bei DB0DSP, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
 ### Hamnet-User-Netz
 * Adressbereich: 44.149.49.64/28
@@ -60,8 +69,8 @@ Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk m
 * en5-0 - DHCP (schule)
 
 ### Hamnet-Router, Mikrotik RB450
-* eth1 - 44.148.24.140 (hamnet backbone)
-* eth2 -
+* eth1 - 44.148.24.140 (hamnet backbone db0dux/db0dsp)
+* eth2 - 44.148.24.209 (hamnet backbone db0dux/db0ukd)
 * eth3 -
 * eth4 - 44.149.49.65 (hamnet user)
 * eth5 -
