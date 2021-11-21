@@ -14,6 +14,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
   * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04
   * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04
+  * 192.168.22.112 - WebRX OLD, vHost kann nach Fertigstellung von webrx gelöscht werden 
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
