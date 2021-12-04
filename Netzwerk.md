@@ -10,11 +10,11 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
   * 192.168.22.11 - Proxmox (Virtualisierungsserver)
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
-  * 192.168.22.82 - Switch 2 (_inaktiv_), Longshine LCS-GS9428
-  * 192.168.22.83 - Switch 3 (außen), Longshine LCS-GS9428
+  * 192.168.22.82 - Switch 2 (außen), Longshine LCS-GS9428
+  * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04
   * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04
-  * 192.168.22.112 - WebRX OLD, vHost kann nach Fertigstellung von webrx gelöscht werden 
+  * 192.168.22.112 - WebRX (alt), VM (_kann nach Fertigstellung von WebRX gelöscht werden_)
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
@@ -57,9 +57,25 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 Bis vor vielen Jahren konnte die Clubstation über das Schulnetz ins Internet gelangen. Seit einer Umstellung des Schulnetzes ist dies aber nicht mehr möglich. Das Netzwerkkabel, welches die Clubstation mit dem Schulnetz verbindet, ist in einem Switch der Schule in einem Raum unterhalb der Clubstation eingesteckt. Auch, wenn das Schulnetz derzeit für die Clubstation nutzlos ist, bleibt das Kabel in der Clubstation eingesteckt, damit das Kabel nicht von der Schule entfernt wird, weil es inaktiv scheint. Eventuell gibt es irgendwann einmal wieder einen nützlichen Sinn.
 
 ## Netzwerk-Topologie
-Die aufgestellten Netzwerk-Switche sind über ein Switch-Interconnect-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt (siehe Beschriftung an den Switchen).
+Die aufgestellten Netzwerk-Switche sind über ein Switch-Interlink-Netzwerk miteinander verbunden. Dabei handelt es sich um normales Ethernet mit VLAN-Tags. Die anderen Netze werden an den Switchen ohne VLAN-Tags bereitgestellt.
 * VLAN 1: Clubstations-Netzwerk
 * VLAN 44: Hamnet-User-Netzwerk
+* VLAN 45: Hamnet-Backbone-Netzwerk, Link zu DB0DSP
+* VLAN 46: Hamnet-Backbone-Netzwerk, Link zu DB0UKD
+
+### Switches
+Die Ports der Switches bei DL0DX sind nach VLANs gruppiert. Der Grund dafür ist, dass zwischen dem Innenbereich der Clubstation und dem Außenbereich nur ein Netzwerkkabel mit Blitzschutz verläuft. Damit trotzdem an allen Switches alle Netzwerke erreichbar sind, verwenden die Switches untereinander (Switch-Interlink) die oben aufgeführten VLANS. Die Ports aller Switches sind folgendermaßen aufgeteilt und beschriftet.
+<pre>
+ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+ ┃    |                                  CLUBSTATIONS-NETZ                                  |    ┃
+ ┃    ┌──────┬──────┬──────┬──────┐┌──────┬──────┬──────┬──────┐┌──────┬──────┬──────┬──────┐    ┃
+ ┃    │   1  │   2  │   3  │   4  ││   5  │   6  │   7  │   8  ││   9  │  10  │  11  │  12  │    ┃
+ ┃    ├──────┼──────┼──────┼──────┤├──────┼──────┼──────┼──────┤├──────┼──────┼──────┼──────┤    ┃
+ ┃    │  13  │  14  │  15  │  16  ││  17  │  18  │  19  │  20  ││   A  │   B  │   C  │   D  │    ┃
+ ┃    └──────┴──────┴──────┴──────┘└──────┴──────┴──────┴──────┘└──────┴──────┴──────┴──────┘    ┃
+ ┃    |        HAMNET-USER        ||    DB0DSP   |    DB0UKD   ||     SWITCH-INTERLINK      |    ┃
+ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+</pre>
 
 ## Router
 ### Clubstations-Router, bintec R232bw
@@ -82,15 +98,15 @@ Bei DL0DX gibt es die automatisch arbeitende Station DB0DUX. DB0DUX ist über Fu
 <pre>
  ┏━━━━━━━━┓ ╭┐   HF   ┌╮ ┏━━━━━━━━┓     LAN      ┏━━━━━━━┓
  ┃ DB0DSP ┠─┤│┄┄┄┄┄┄┄┄│├─┨ DB0DUX ┠──┬────────┬──┨ DL0DX ┃
- ┗━━━━━━━━┛ ╰┘        └╯ ┗━━━━━━━━┛  │        │  ┗━━━━━━━┛
-                                  ╭╮ │ ╭╮  ╭╮ │ ╭╮
-                                  │├─┴─┤│  │├─┴─┤│
-                                  ╰╯   ╰╯  ╰╯   ╰╯
+ ┗━━━━━━━━┛ ╰┘        └╯ ┗┯━━━━━━━┛  │        │  ┗━━━━━━━┛
+ ┏━━━━━━━━┓ ╭┐   HF   ┌╮  │       ╭╮ │ ╭╮  ╭╮ │ ╭╮
+ ┃ DB0UKD ┠─┤│┄┄┄┄┄┄┄┄│├──┘       │├─┴─┤│  │├─┴─┤│
+ ┗━━━━━━━━┛ ╰┘        └╯          ╰╯   ╰╯  ╰╯   ╰╯
                                   HF-User-Einstiege
 </pre>
 
 ## Internet
-Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Unitymedia-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Clubstations-Router bei DL0DX auf. Dieser Clubstations-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Unitymedia-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
+Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunneln. Ein Router an einem Vodafone-Kabel-Anschluss (600/40) baut einen PPTP-VPN zu DB0GW an der Universität Duisburg auf, womit der Router ins Hamnet gelangt. Durch diesen Tunnel und einige Hamnet-HF-Knoten baut derselbe Router einen IPSec-Tunnel zum Clubstations-Router bei DL0DX auf. Dieser Clubstations-Router leitet alle Pakete ans Internet durch den IPSec-Tunnel an den Router am Vodafone-Anschluss, wo die Pakete per NAT maskiert werden und ins Internet gelangen.
 
 <pre>
  ─┬── Internet-Traffic
