@@ -37,7 +37,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.148.24.209 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
   * 44.148.24.210 - Antenne bei DB0DUX zu DB0UKD, Ubiquiti airFiber 60 LR (Station)
   * 44.148.24.213 - Antenne bei DB0UKD zu DB0DUX, Ubiquiti airFiber 60 LR (AccessPoint)
-  * 44.148.24.214 - Hamnet-Router bei DB0DSP, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
+  * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
 ### Hamnet-User-Netz
 * Adressbereich: 44.149.49.64/28
