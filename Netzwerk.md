@@ -18,7 +18,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
-  * DHCP - Festnetz-Telefon, Siemens optiPoint 105 S
+  * DHCP - Festnetz-Telefon, Siemens optiPoint 150 S
   * DHCP - LoraWAN-Empfänger (außen), Lorix One
   * DHCP - Freifunk-Router (außen), TP-Link TL-WA801ND
   * DHCP - diverse PCs und WLAN-Geräte
