@@ -49,6 +49,10 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
   * 44.149.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
   * 44.149.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
+  * 44.149.49.71 - WebRX (VM)
+  * 44.149.49.72 - NixOS
+  * 44.149.49.73 - PDF-Service
+  * 44.149.49.74 - WebRX (Pi)
   * DHCP - diverse Benutzer über den User-Einstieg
 
 ### Schul-Netz
