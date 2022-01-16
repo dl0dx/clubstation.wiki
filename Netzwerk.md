@@ -28,14 +28,14 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 * Broadcast: 44.148.24.143
 * HostMin:   44.148.24.137
 * HostMax:   44.148.24.142
-* Hosts/Net: 6  
+* Hosts: 6  
 * Knoten:
   * 44.148.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dsp))
   * 44.148.24.138 - Antenne bei DB0DSP zu DB0DUX, Ubiquiti PowerBeam M5 400-ISO (Station)
   * 44.148.24.139 - Antenne bei DB0DUX zu DB0DSP, Ubiquiti PowerBeam M5 400-ISO (AccessPoint)
   * 44.148.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
   * 44.148.24.141 - _free_
-  * 44.148.24.142 - _free
+  * 44.148.24.142 - _free_
 
 ### Hamnet-Backbone-Netz DB0DUX <-> DB0UKD
 * Adressbereich: 44.148.24.208/29
@@ -47,6 +47,12 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
 
 ### Hamnet-Service-Netz
 * Adressbereich: 44.149.49.64/28
+* Adressbereich: 44.149.49.64/28 (**Service-Network**)
+* Broadcast: 44.149.49.79
+* Netmask: 255.255.255.240
+* Anzahl Service-IP Adressen: 14
+* HostMin:   44.149.49.65
+* HostMax:   44.149.49.78
 * Knoten:
   * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
   * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
