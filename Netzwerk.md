@@ -40,7 +40,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
 ### Hamnet-User-Netz
-* Adressbereich: 44.149.49.64/28 (Service-Network)
+* Adressbereich: 44.149.49.64/28 (**Service-Network**)
 * Broadcast: 44.149.49.79
 * Netmask: 255.255.255.240
 * Anzahl Service-IP Adressen: 14
@@ -63,9 +63,9 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.76 - DHCP, diverse Benutzer über den User-Einstieg
   * 44.149.49.77 - DHCP, diverse Benutzer über den User-Einstieg
   * 44.149.49.78 - DHCP, diverse Benutzer über den User-Einstieg
-  * 44.149.49.79 - Broadcast 
+  * 44.149.49.79 - Broadcast (nicht nutzbar)
 
-* Adressbereich: 44.149.49.64/27 (Site-Network) 
+* Adressbereich: 44.149.49.64/27 (**Site-Network**) 
 * Netmask:   255.255.255.224 = 27
 * Network:   44.149.49.64/27
 * Broadcast: 44.149.49.95
@@ -87,7 +87,7 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.92 - 
   * 44.149.49.93 - 
   * 44.149.49.94 - 
-  * 44.149.49.95 - Broadcast
+  * 44.149.49.95 - Broadcast (nicht nutzbar)
 
 ### Schul-Netz
 * Adressbereich: _unbekannt_
