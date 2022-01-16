@@ -40,9 +40,15 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
 ### Hamnet-User-Netz
-* Adressbereich: 44.149.49.64/28
+* Adressbereich: 44.149.49.64/28 (Service-Network)
+* Broadcast: 44.149.49.79
+* Netmask: 255.255.255.240
+* Anzahl Service-IP Adressen: 14
+* HostMin:   44.149.49.65
+* HostMax:   44.149.49.78
 * DHCP-Bereich: 44.149.49.71 - 44.149.49.78
 * Knoten:
+  * 44.149.49.64 - Network Adresse (nicht nutzbar)
   * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
   * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
   * 44.149.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
@@ -52,8 +58,12 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.71 - WebRX (VM)
   * 44.149.49.72 - NixOS
   * 44.149.49.73 - PDF-Service
-  * 44.149.49.74 - WebRX (Pi)
-  * DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.74 - WebRX (Pi)  
+  * 44.149.49.75 - DHCP, diverse Benutzer über den User-Einstieg
+  * 44.149.49.76 - DHCP, diverse Benutzer über den User-Einstieg
+  * 44.149.49.77 - DHCP, diverse Benutzer über den User-Einstieg
+  * 44.149.49.78 - DHCP, diverse Benutzer über den User-Einstieg
+  * 44.149.49.79 - Broadcast 
 
 ### Schul-Netz
 * Adressbereich: _unbekannt_
