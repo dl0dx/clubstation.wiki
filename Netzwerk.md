@@ -65,6 +65,30 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.78 - DHCP, diverse Benutzer über den User-Einstieg
   * 44.149.49.79 - Broadcast 
 
+* Adressbereich: 44.149.49.64/27 (Site-Network) 
+* Netmask:   255.255.255.224 = 27
+* Network:   44.149.49.64/27
+* Broadcast: 44.149.49.95
+* HostMin:   44.149.49.65
+* HostMax:   44.149.49.94
+* Hosts/Net: 30
+  * 44.149.49.80 -
+  * 44.149.49.81 - 
+  * 44.149.49.82 - 
+  * 44.149.49.83 - 
+  * 44.149.49.84 - 
+  * 44.149.49.85 - 
+  * 44.149.49.86 - 
+  * 44.149.49.87 - 
+  * 44.149.49.88 - 
+  * 44.149.49.89 - 
+  * 44.149.49.90 - 
+  * 44.149.49.91 - 
+  * 44.149.49.92 - 
+  * 44.149.49.93 - 
+  * 44.149.49.94 - 
+  * 44.149.49.95 - Broadcast
+
 ### Schul-Netz
 * Adressbereich: _unbekannt_
 
