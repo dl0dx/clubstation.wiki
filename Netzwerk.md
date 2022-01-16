@@ -12,9 +12,9 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (außen), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
-  * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04
-  * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04
-  * 192.168.22.112 - WebRX (alt), VM (_kann nach Fertigstellung von WebRX gelöscht werden_)
+  * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04 (_inaktiv_)
+  * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04 (_inaktiv_)
+  * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
   * DHCP - Hamnet-Telefon, Linksys SPA941
@@ -39,55 +39,30 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.148.24.213 - Antenne bei DB0UKD zu DB0DUX, Ubiquiti airFiber 60 LR (AccessPoint)
   * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
-### Hamnet-User-Netz
-* Adressbereich: 44.149.49.64/28 (**Service-Network**)
-* Broadcast: 44.149.49.79
-* Netmask: 255.255.255.240
-* Anzahl Service-IP Adressen: 14
-* HostMin:   44.149.49.65
-* HostMax:   44.149.49.78
-* DHCP-Bereich: 44.149.49.71 - 44.149.49.78
+### Hamnet-Service-Netz
+* Adressbereich: 44.149.49.64/28
 * Knoten:
-  * 44.149.49.64 - Network Adresse (nicht nutzbar)
   * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
   * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
   * 44.149.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
   * 44.149.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
   * 44.149.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
   * 44.149.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.149.49.71 - WebRX (VM)
+  * 44.149.49.71 - WebRX (VM) (_inaktiv_)
   * 44.149.49.72 - NixOS
-  * 44.149.49.73 - PDF-Service
-  * 44.149.49.74 - WebRX (Pi)  
-  * 44.149.49.75 - DHCP, diverse Benutzer über den User-Einstieg
-  * 44.149.49.76 - DHCP, diverse Benutzer über den User-Einstieg
-  * 44.149.49.77 - DHCP, diverse Benutzer über den User-Einstieg
-  * 44.149.49.78 - DHCP, diverse Benutzer über den User-Einstieg
-  * 44.149.49.79 - Broadcast (nicht nutzbar)
+  * 44.149.49.73 - R01-Portal
+  * 44.149.49.74 - _frei_
+  * 44.149.49.75 - _frei_
+  * 44.149.49.76 - _frei_
+  * 44.149.49.77 - _frei_
+  * 44.149.49.78 - _frei_
 
-* Adressbereich: 44.149.49.64/27 (**Site-Network**) 
-* Netmask:   255.255.255.224 = 27
-* Network:   44.149.49.64/27
-* Broadcast: 44.149.49.95
-* HostMin:   44.149.49.65
-* HostMax:   44.149.49.94
-* Hosts/Net: 30
-  * 44.149.49.80 -
-  * 44.149.49.81 - 
-  * 44.149.49.82 - 
-  * 44.149.49.83 - 
-  * 44.149.49.84 - 
-  * 44.149.49.85 - 
-  * 44.149.49.86 - 
-  * 44.149.49.87 - 
-  * 44.149.49.88 - 
-  * 44.149.49.89 - 
-  * 44.149.49.90 - 
-  * 44.149.49.91 - 
-  * 44.149.49.92 - 
-  * 44.149.49.93 - 
-  * 44.149.49.94 - 
-  * 44.149.49.95 - Broadcast (nicht nutzbar)
+### Hamnet-User-Netz (Reserviert)
+* Adressbereich: 44.149.49.80/28
+* DHCP-Bereich: 44.149.49.82 - 44.149.49.94
+* Knoten:
+  * 44.149.49.81 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
+  * DHCP - diverse Benutzer über den User-Einstieg
 
 ### Schul-Netz
 * Adressbereich: _unbekannt_
