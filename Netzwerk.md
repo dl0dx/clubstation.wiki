@@ -1,10 +1,11 @@
-Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin enthaltenen Knoten und die Netzwerk-Topologie.
+Dieser Artikel beschreibt die derzeit bei DL0DX und DB0DUX genutzten IPv4-Netze, die darin enthaltenen Knoten und die Netzwerk-Topologie.
+Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
 
 ## IPv4-Adressbereiche
 
 ### Clubstations-Netz
-* Adressbereich: 192.168.22.0/24
-* DHCP-Bereich: 192.168.22.201 - 192.168.22.249
+* Adressbereich: 192.168.22.0/24 (255.255.255.0)
+* Nutzbar: 192.168.22.1 - 192.168.22.254 (254 Adressen)
 * Knoten:
   * 192.168.22.1 - Clubstations-Router bei DL0DX, bintec R232bw, __DHCP-Server__
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
@@ -12,59 +13,56 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (außen), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
-  * 192.168.22.110 - WebRX, VM, Ubuntu Server 20.04 (_inaktiv_)
-  * 192.168.22.111 - RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04 (_inaktiv_)
-  * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
+  * 192.168.22.110 - ~~WebRX, VM, Ubuntu Server 20.04~~ (_inaktiv_)
+  * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
+  * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
+    * Hamnet-Telefon, Linksys SPA941
+    * Festnetz-Telefon, Siemens optiPoint 150 S
+    * LoraWAN-Empfänger (außen), Lorix One
+    * Freifunk-Router (außen), TP-Link TL-WA801ND
+    * diverse PCs und WLAN-Geräte
+    * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
-  * DHCP - Hamnet-Telefon, Linksys SPA941
-  * DHCP - Festnetz-Telefon, Siemens optiPoint 150 S
-  * DHCP - LoraWAN-Empfänger (außen), Lorix One
-  * DHCP - Freifunk-Router (außen), TP-Link TL-WA801ND
-  * DHCP - diverse PCs und WLAN-Geräte
 
 ### Hamnet-Backbone-Netz DB0DUX <-> DB0DSP
-* Adressbereich: 44.148.24.136/29  (255.255.255.248)
-* Broadcast: 44.148.24.143
-* HostMin:   44.148.24.137
-* HostMax:   44.148.24.142
-* Hosts: 6  
-* Knoten:
+* Adressbereich: 44.148.24.136/29 (255.255.255.248)
+* Nutzbar: 44.148.24.137 - 44.148.24.142 (6 Adressen)
+* Adressen:
+  * 44.148.24.136 - _Netzadresse_
   * 44.148.24.137 - Hamnet-Router bei DB0DSP, Mikrotik RB1200 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dsp))
   * 44.148.24.138 - Antenne bei DB0DSP zu DB0DUX, Ubiquiti PowerBeam M5 400-ISO (Station)
   * 44.148.24.139 - Antenne bei DB0DUX zu DB0DSP, Ubiquiti PowerBeam M5 400-ISO (AccessPoint)
-  * 44.148.24.140 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
-  * 44.148.24.141 - _free_
-  * 44.148.24.142 - _free_
+  * 44.148.24.140 - Hamnet-Router bei DB0DUX, Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
+  * 44.148.24.141 - _frei_
+  * 44.148.24.142 - _frei_
+  * 44.148.24.143 - _Broadcast_
 
 ### Hamnet-Backbone-Netz DB0DUX <-> DB0UKD
 * Adressbereich: 44.148.24.208/29 (255.255.255.248)
-* Broadcast: 44.148.24.215
-* HostMin:   44.148.24.209
-* HostMax:   44.148.24.214
-* Anzahl der Hosts: 6
-* Knoten:
-  * 44.148.24.209 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
+* Nutzbar: 44.148.24.209 - 44.148.24.214 (6 Adressen)
+* Adressen:
+  * 44.148.24.208 - _Netzadresse_
+  * 44.148.24.209 - Hamnet-Router bei DB0DUX, Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
   * 44.148.24.210 - Antenne bei DB0DUX zu DB0UKD, Ubiquiti airFiber 60 LR (Station)
   * 44.148.24.211 - _frei_
   * 44.148.24.212 - _frei_ 
   * 44.148.24.213 - Antenne bei DB0UKD zu DB0DUX, Ubiquiti airFiber 60 LR (AccessPoint)
   * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
+  * 44.148.24.215 - _Broadcast_
 
 ### Hamnet-Service-Netz
 * Adressbereich: 44.149.49.64/28 (255.255.255.240)
-* Broadcast: 44.149.49.79
-* HostMin:   44.149.49.65
-* HostMax:   44.149.49.78
-* Anzahl Service-IP Adressen: 14
-* Knoten:
-  * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
+* Nutzbar: 44.149.49.65 - 44.149.49.78 (14 Adressen)
+* Adressen:
+  * 44.149.49.64 - _Netzadresse_
+  * 44.149.49.65 - Hamnet-Router bei DB0DUX, Mikrotik RB450, DHCP-Server
   * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
-  * 44.149.49.67 - User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.149.49.68 - User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.149.49.69 - User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.149.49.70 - User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5
-  * 44.149.49.71 - WebRX (VM) (_inaktiv_)
+  * 44.149.49.67 - ~~User-Einstieg Süd-Ost bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
+  * 44.149.49.68 - ~~User-Einstieg Süd-West bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
+  * 44.149.49.69 - ~~User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
+  * 44.149.49.70 - ~~User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
+  * 44.149.49.71 - ~~WebRX (VM)~~ (_inaktiv_)
   * 44.149.49.72 - NixOS
   * 44.149.49.73 - R01-Portal
   * 44.149.49.74 - _frei_
@@ -72,31 +70,16 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.76 - _frei_
   * 44.149.49.77 - _frei_
   * 44.149.49.78 - _frei_
-  * 44.149.49.79 - Broadcast
+  * 44.149.49.79 - _Broadcast_
 
-### Hamnet-User-Netz (Reserviert)
+### Hamnet-User-Netz
 * Adressbereich: 44.149.49.80/28 (255.255.255.240)
-* Broadcast: 44.149.49.95
-* HostMin:   44.149.49.81
-* HostMax:   44.149.49.94
-* Anzahl der Hosts: 14
-* DHCP-Bereich: 44.149.49.82 - 44.149.49.94
-* Knoten:
-  * 44.149.49.80 - Netzwerk Adresse
-  * 44.149.49.81 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
-  * 44.149.49.82 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.83 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.84 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.85 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.86 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.87 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.88 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.89 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.90 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.91 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.92 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.93 - DHCP - diverse Benutzer über den User-Einstieg
-  * 44.149.49.94 - DHCP - diverse Benutzer über den User-Einstieg
+* Nutzbar: 44.149.49.81 - 44.149.49.94 (14 Adressen)
+* Adressen:
+  * 44.149.49.80 - _Netzadresse_
+  * 44.149.49.81 - Hamnet-Router bei DB0DUX, Mikrotik RB450, DHCP-Server
+  * 44.149.49.82 - 44.149.49.94 - DHCP-Bereich
+    * diverse Benutzer über den User-Einstieg
   * 44.149.49.95 - Broadcast
 
 ### Schul-Netz
@@ -137,11 +120,11 @@ Die Ports der Switches bei DL0DX sind nach VLANs gruppiert. Der Grund dafür ist
 * eth1 - 44.148.24.140 (hamnet backbone db0dux/db0dsp)
 * eth2 - 44.148.24.209 (hamnet backbone db0dux/db0ukd)
 * eth3 -
-* eth4 - 44.149.49.65 (hamnet user)
+* eth4 - 44.149.49.65 (hamnet service/user)
 * eth5 -
 
 ## Hamnet
-Bei DL0DX gibt es die automatisch arbeitende Station DB0DUX. DB0DUX ist über Funk (jeweils ein Ubiquiti PowerBeam M5 400 ISO) an DB0DSP und damit ans Hamnet angebunden. DB0DUX stellt über vier Sektor-Antennen (jeweils Ubiquiti NanoStation M5) einen Benutzer-Einstieg auf 5 GHz bereit (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux)). Ebenfalls als Benutzer ist DL0DX über den Clubstations-Router per Ethernet-Kabel an DB0DUX und damit ans Hamnet angebunden.
+Am Standort der Clubstation DL0DX gibt es die automatisch arbeitende Station DB0DUX. DB0DUX ist über Funk an DB0DSP und DB0UKD und damit ans Hamnet angebunden. DB0DUX stellt über vier Sektor-Antennen Benutzer-Einstiege auf 5 GHz bereit (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux), User-Netz). Zudem sind per Ethernet-Kabel einige Knoten (unter anderem ein VM-Server und der Clubstations-Router von DL0DX) mit DB0DUX verbunden, die darüber ans Hamnet angebunden sind und Dienste anbieten (Service-Netz).
 
 <pre>
  ┏━━━━━━━━┓ ╭┐   HF   ┌╮ ┏━━━━━━━━┓     LAN      ┏━━━━━━━┓
@@ -159,7 +142,7 @@ Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunne
 <pre>
  ─┬── Internet-Traffic
  ┏│━┓
- ┃└╖┃ VPN-Router im Internet (verpackt Internet in IPSec-Tunnel)
+ ┃└╖┃ VPN-Router im Internet (verpackt das Internet in einen IPSec-Tunnel)
  ┗━║┛
    ║ Internet (PPTP-VPN) [~14 Hops / 31 ms]
   ┏║━┓
@@ -175,7 +158,7 @@ Die Internet-Versorgung der Clubstation geschieht über eine Kette von VPN-Tunne
     ┗━╎┛
       ╎ Funkstrecke (Hamnet) [ISM 5,5 GHz / 40 MHz / 2,1 km / 3 ms]
      ┏╎━┓
-     ┃└┐┃ DB0DUX Düsseldorf (holt Internet aus IPSec-Tunnel)
+     ┃└┐┃ DB0DUX Düsseldorf (holt das Internet aus dem IPSec-Tunnel)
      ┗━│┛
        └── Internet-Traffic für DL0DX
 </pre>
