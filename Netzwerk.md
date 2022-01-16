@@ -38,21 +38,25 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.148.24.142 - _free_
 
 ### Hamnet-Backbone-Netz DB0DUX <-> DB0UKD
-* Adressbereich: 44.148.24.208/29
+* Adressbereich: 44.148.24.208/29 (255.255.255.248)
+* Broadcast: 44.148.24.215
+* HostMin:   44.148.24.209
+* HostMax:   44.148.24.214
+* Anzahl der Hosts: 6
 * Knoten:
   * 44.148.24.209 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450 (siehe [HamnetDB](https://hamnetdb.net/?q=db0dux))
   * 44.148.24.210 - Antenne bei DB0DUX zu DB0UKD, Ubiquiti airFiber 60 LR (Station)
+  * 44.148.24.211 - _frei_
+  * 44.148.24.212 - _frei_ 
   * 44.148.24.213 - Antenne bei DB0UKD zu DB0DUX, Ubiquiti airFiber 60 LR (AccessPoint)
   * 44.148.24.214 - Hamnet-Router bei DB0UKD, Mikrotik CRS125-24G-1S-RM (siehe [HamnetDB](https://hamnetdb.net/?q=db0ukd))
 
 ### Hamnet-Service-Netz
-* Adressbereich: 44.149.49.64/28
-* Adressbereich: 44.149.49.64/28 (**Service-Network**)
+* Adressbereich: 44.149.49.64/28 (255.255.255.240)
 * Broadcast: 44.149.49.79
-* Netmask: 255.255.255.240
-* Anzahl Service-IP Adressen: 14
 * HostMin:   44.149.49.65
 * HostMax:   44.149.49.78
+* Anzahl Service-IP Adressen: 14
 * Knoten:
   * 44.149.49.65 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
   * 44.149.49.66 - Clubstations-Router bei DL0DX, bintec R232bw
@@ -68,13 +72,32 @@ Dieser Artikel beschreibt die derzeit bei DL0DX genutzten IPv4-Netze, die darin 
   * 44.149.49.76 - _frei_
   * 44.149.49.77 - _frei_
   * 44.149.49.78 - _frei_
+  * 44.149.49.79 - Broadcast
 
 ### Hamnet-User-Netz (Reserviert)
-* Adressbereich: 44.149.49.80/28
+* Adressbereich: 44.149.49.80/28 (255.255.255.240)
+* Broadcast: 44.149.49.95
+* HostMin:   44.149.49.81
+* HostMax:   44.149.49.94
+* Anzahl der Hosts: 14
 * DHCP-Bereich: 44.149.49.82 - 44.149.49.94
 * Knoten:
+  * 44.149.49.80 - Netzwerk Adresse
   * 44.149.49.81 - Hamnet-Router bei DB0DUX (bzw. DL0DX), Mikrotik RB450, DHCP-Server
-  * DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.82 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.83 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.84 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.85 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.86 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.87 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.88 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.89 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.90 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.91 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.92 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.93 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.94 - DHCP - diverse Benutzer über den User-Einstieg
+  * 44.149.49.95 - Broadcast
 
 ### Schul-Netz
 * Adressbereich: _unbekannt_
