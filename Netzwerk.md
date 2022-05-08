@@ -22,6 +22,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * Freifunk-Router (außen), TP-Link TL-WA801ND
     * diverse PCs und WLAN-Geräte
     * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
+    * 192.168.22.230 - temp. Webcam
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
 
