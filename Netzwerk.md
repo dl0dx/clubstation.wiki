@@ -15,6 +15,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
   * 192.168.22.110 - ~~WebRX, VM, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
+  * 192.168.22.112 - R01-Portal, Hamnet Webserver
   * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
