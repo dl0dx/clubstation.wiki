@@ -13,6 +13,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (außen), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
+  * 192.168.22.89 - WLAN-AP (Wlan im Außenschrank)
   * 192.168.22.110 - ~~WebRX, VM, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.112 - R01-Portal, Hamnet Webserver
