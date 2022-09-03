@@ -21,7 +21,8 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
     * LoraWAN-Empfänger (außen), Lorix One
-    * Freifunk-Router (außen), TP-Link TL-WA801ND
+    * LoRaAPRS (außen)
+    * ~~Freifunk-Router (außen), TP-Link TL-WA801ND~~
     * diverse PCs und WLAN-Geräte
     * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
     * 192.168.22.230 - temp. Webcam
