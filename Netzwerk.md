@@ -70,7 +70,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 44.149.49.71 - ~~WebRX (VM)~~ (_inaktiv_)
   * 44.149.49.72 - NixOS (Grafana, netdata, Webcam, Hamnet iperf Dashboard, postgresql) 
   * 44.149.49.73 - R01-Portal
-  * 44.149.49.74 - NAS
+  * 44.149.49.74 - NAS teradrei
   * 44.149.49.75 - Hostname eme (NixOS Proxmox-Instanz ID-121, temporäres Hamnet VPN, EME)
   * 44.149.49.76 - _frei_
   * 44.149.49.77 - _frei_
