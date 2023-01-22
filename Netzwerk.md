@@ -24,6 +24,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * LoRaAPRS (außen)
     * ~~Freifunk-Router (außen), TP-Link TL-WA801ND~~
     * diverse PCs und WLAN-Geräte
+    * 192.168.22.204 - Pi-Start
     * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
     * 192.168.22.230 - temp. Webcam
     * 192.168.22.244 - Hamclock
