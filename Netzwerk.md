@@ -16,7 +16,8 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.89 - WLAN-AP (Wlan im Außenschrank)
   * 192.168.22.110 - ~~WebRX, VM, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
-  * 192.168.22.112 - R01-Portal, Hamnet Webserver
+  * 192.168.22.112 - portal, R01-Portal, Webserver
+  * 192.168.22.201 - XTAL Server
   * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
@@ -69,9 +70,9 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 44.149.49.69 - ~~User-Einstieg Nord-Ost bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
   * 44.149.49.70 - ~~User-Einstieg Nord-West bei DB0DUX, Ubiquiti NanoStation M5~~ (_geplant_)
   * 44.149.49.71 - ~~WebRX (VM)~~ (_inaktiv_)
-  * 44.149.49.72 - NixOS (Grafana, netdata, Webcam, Hamnet iperf Dashboard, postgresql) 
-  * 44.149.49.73 - R01-Portal
-  * 44.149.49.74 - NAS teradrei
+  * 44.149.49.72 - xtal, NixOS (Grafana, netdata, Webcam, Hamnet iperf Dashboard, postgresql) 
+  * 44.149.49.73 - portal, R01-Portal
+  * 44.149.49.74 - teradrei, NAS System
   * 44.149.49.75 - Hostname eme (NixOS Proxmox-Instanz ID-121, temporäres Hamnet VPN, EME)
   * 44.149.49.76 - _frei_
   * 44.149.49.77 - _frei_
