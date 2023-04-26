@@ -17,18 +17,20 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.110 - ~~WebRX, VM, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.112 - portal, R01-Portal, Webserver
-  * 192.168.22.201 - XTAL Server
   * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
+    
+    DHCP mit statischer Bindung:
+    * 192.168.22.201 - xtal Server
+    * 192.168.22.204 - Pi-Start
+    * 192.168.22.205 - eme (Tailscale endpoint)
+    * 192.168.22.218 - LoRaAPRS (außen)
+    * 192.168.22.220 - Hamclock
+    * 192.168.22.230 - Webcam
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
     * LoraWAN-Empfänger (außen), Lorix One
-    * LoRaAPRS (außen)
     * ~~Freifunk-Router (außen), TP-Link TL-WA801ND~~
     * diverse PCs und WLAN-Geräte
-    * 192.168.22.204 - Pi-Start
-    * 192.168.22.229 - OpenWebRX (außen), Raspberry Pi 4
-    * 192.168.22.230 - temp. Webcam
-    * 192.168.22.244 - Hamclock
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
   * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
 
