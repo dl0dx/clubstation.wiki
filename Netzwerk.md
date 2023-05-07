@@ -21,7 +21,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     
     DHCP mit statischer Bindung:
     * 192.168.22.201 - xtal Server
-    * 192.168.22.204 - Pi-Start
+    * 192.168.22.204 - Pi-Star
     * 192.168.22.205 - eme (Tailscale endpoint)
     * 192.168.22.218 - LoRaAPRS (außen)
     * 192.168.22.220 - Hamclock
