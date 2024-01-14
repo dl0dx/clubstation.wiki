@@ -19,7 +19,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.111 - ~~RTL-TCP (außen), Raspberry Pi 3, Ubuntu Server 20.04~~ (_inaktiv_)
   * 192.168.22.112 - portal, R01-Portal, Webserver
   * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
-    DHCP mit statischer Bindung in der FW:
+#### DHCP mit statischer Bindung in der FW:
     * 192.168.22.201 - xtal Server
     * 192.168.22.204 - Pi-Star
     * 192.168.22.205 - eme (Tailscale endpoint)
@@ -28,7 +28,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * 192.168.22.220 - Hamclock
     * 192.168.22.230 - Webcam
     * 192.168.22.232 - websdr (OpenWebSDR+)
-    DHCP mit dynamischer Bindung: 
+#### DHCP mit dynamischer Bindung: 
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
     * LoraWAN-Empfänger (außen), Lorix One
