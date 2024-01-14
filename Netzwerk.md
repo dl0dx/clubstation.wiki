@@ -20,13 +20,15 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.112 - portal, R01-Portal, Webserver
   * 192.168.22.201 - 192.168.22.249 - DHCP-Bereich
     
-    DHCP mit statischer Bindung:
+    DHCP mit statischer Bindung in der FW:
     * 192.168.22.201 - xtal Server
     * 192.168.22.204 - Pi-Star
     * 192.168.22.205 - eme (Tailscale endpoint)
-    * 192.168.22.218 - LoRaAPRS (außen)
+    * 192.168.22.212 - DL0DX-10 LoraAPRS
+    * 192.168.22.218 - aprs
     * 192.168.22.220 - Hamclock
     * 192.168.22.230 - Webcam
+    * 192.168.22.232 - websdr (OpenWebSDR+)
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
     * LoraWAN-Empfänger (außen), Lorix One
