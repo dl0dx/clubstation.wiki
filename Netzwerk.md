@@ -11,6 +11,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
   * 192.168.22.11 - Proxmox (Virtualisierungsserver)
   * 192.168.22.71 - 192.168.22.73 Rotorsteuerungs-ESPs
+  * 192.168.22.74 - 192.168.22.75 Display-ESPs
   * 192.168.22.81 - Switch 1 (innen), Longshine LCS-GS9428
   * 192.168.22.82 - Switch 2 (außen), Longshine LCS-GS9428
   * 192.168.22.83 - Switch 3 (_inaktiv_), Longshine LCS-GS9428
