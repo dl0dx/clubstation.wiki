@@ -39,7 +39,8 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * ~~Freifunk-Router (außen), TP-Link TL-WA801ND~~
     * diverse PCs und WLAN-Geräte
   * 192.168.22.250 - Anwesenheits-Sensor, VM, Ubuntu Server 20.04
-  * 192.168.22.251 - AccessPoint für WLAN "DL0DX"
+  * 192.168.22.251 - WLAN AP MSI, SSID: "DL0DX" (msi-wlan)
+  * 192.168.22.252 - WLAN AP FritzBox, SSID: "DL0DX" (fb-wlan)
 
 ### Hamnet-Backbone-Netz DB0DUX <-> DB0DSP
 * Adressbereich: 44.148.24.136/29 (255.255.255.248)
