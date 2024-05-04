@@ -29,9 +29,9 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
     * 192.168.22.212 - DL0DX-10 LoraAPRS
     * 192.168.22.218 - aprs
     * 192.168.22.220 - Hamclock
-    * 192.168.22.221 - ThinkCentre M700 NixOS (OpenWebSDR, cockpit)
     * 192.168.22.230 - Webcam
     * 192.168.22.232 - websdr (OpenWebSDR+)
+    * 192.168.22.242 - ThinkCentre M700 NixOS (OpenWebSDR, cockpit)
 #### DHCP mit dynamischer Bindung: 
     * Hamnet-Telefon, Linksys SPA941
     * Festnetz-Telefon, Siemens optiPoint 150 S
