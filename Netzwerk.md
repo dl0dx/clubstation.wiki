@@ -10,6 +10,7 @@ Dabei ist DL0DX die Clubstation, DB0DUX das Hamnet am Standort der Clubstation.
   * 192.168.22.1 - Clubstations-Router bei DL0DX, bintec R232bw, __DHCP-Server__
   * 192.168.22.5 - schaltbare Steckdosenleiste, Koukaam Netio 230b
   * 192.168.22.11 - Proxmox (Virtualisierungsserver)
+  * 192.168.22.20 - eme (Tailscale endpoint)
   * 192.168.22.71 - ESP32 Rotorsteuerung 20 Meter
   * 192.168.22.72 - ESP32 Rotorsteuerung 15 Meter
   * 192.168.22.73 - ESP32 Rotorsteuerung 10 Meter
