@@ -1,5 +1,11 @@
 ## Sonderrufzeichen
 
+### DD2024EM
+* Special Callsign for the European Football Championship 2024
+* ACTIVE 02/06/2024 to 16/06/2024
+* Operators : DK7TX, DL5JS, DL1MC, DL5RFK, DM5MD, DM1MF
+<img src="Sonderrufzeichen/DD2024EM.jpg" alt="DD2024EM" width="50%">
+
 ### DL19JDAY (Japantag in Düsseldorf)
 * ACTIVE 04/15/2019 to 05/26/2019
 * Operators : DK7TX, DO6PA, DO4TP, DL0DX
