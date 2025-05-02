@@ -26,7 +26,7 @@
 ### DL70NRW 70 Jahre Nordrhein-Westfahlen
 * Gründung des Bundesland [Nordrhein-Westfahlen](https://de.wikipedia.org/wiki/Nordrhein-Westfalen) im Jahr
 * Aktiv: 01.08.2016 bis 31.12.2016
-* <img src="DL70NRW.jpg" alt="DL70NRW" width="50%">
+<img src="Sonderrufzeichen/DL70NRW.jpg" alt="DL70NRW" width="50%">
 
 ### DL150HZ
 * 150 . Geburtstags von [Heinrich Hertz (* 22. Februar 1857, † 1. Januar 1894)](https://de.wikisource.org/wiki/Heinrich_Hertz)
